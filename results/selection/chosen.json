@@ -1,0 +1,14 @@
+{
+ "features": [
+  {
+   "source": "vlm",
+   "layer": 10,
+   "pool": "agentview"
+  }
+ ],
+ "name": "vlm_L10_agentview",
+ "chosen_by": "user",
+ "criterion": "chosen by hand on 2026-11-29 from the L1 sweep (results/selection/sweep_l1.md; fit on fit split, scored on val)",
+ "val_mae": 15.657977956170214,
+ "val_mae_t0": 23.42672616580853
+}
