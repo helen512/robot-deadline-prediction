@@ -6,8 +6,6 @@ On new scenes of familiar tasks, a probe combining success and timing caught **1
 
 These two examples show how confidence changed every half second. Both robots finished the task. Only the first beat the 8.4-second deadline. The graph ends at completion or 7.5 seconds, whichever comes first.
 
-**Mingyue Deng** · University of Waterloo ECE 780 team project with Thomas Badros and Lakshya Rao. I collected LIBERO rollouts, extracted frozen π₀.₅ policy activations, trained probes and evaluated missed deadlines.
-
 ## Replay the saved predictions
 
 With Python and NumPy installed, run this from the repository root.
